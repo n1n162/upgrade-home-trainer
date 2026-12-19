@@ -4,7 +4,7 @@
 Le frein Tacx T1901 et la console Tacx Basic T1652 sont recuperes et disponibles physiquement. L'inventaire est realise a partir des observations communiquees par Nicolas, sans photos.
 
 ## Objectif
-Consigner les references, inscriptions, liaisons et connecteurs effectivement observes, en separant clairement les faits des hypotheses.
+Consigner les references, inscriptions, liaisons, connecteurs et observations de fonctionnement effectivement rapportees, en separant clairement les faits des hypotheses.
 
 ## Perimetre (fichiers concernes)
 - docs/t1901/README.md
@@ -23,17 +23,21 @@ Consigner les references, inscriptions, liaisons et connecteurs effectivement ob
 ## Criteres de validation (mesurables)
 - Le frein T1901 et la console Basic T1652 sont identifies sans les confondre.
 - Les inscriptions 210-240 V AC, 50 Hz et 60 W sont consignees comme donnees d'etiquette.
-- La liaison modulaire 6 contacts et sa deconnexion cote frein sont documentees sans inventer le brochage.
+- La liaison modulaire 6 contacts, ses 6 fils visibles et sa deconnexion aux deux extremites sont documentes sans inventer le brochage.
 - La prise jack 3,5 mm est documentee comme presente, inutilisee et de fonction non confirmee.
 - L'absence de capteur de cadence d'origine et l'option BLE envisagee sont documentees.
+- La position du capteur de vitesse sur le rouleau et le comportement de la vitesse affichee sont consignes ; sa technologie et son signal restent explicitement inconnus.
 - Les mesures non effectuees et les inconnues sont explicites.
 
 ## A faire relire par le cerveau du projet
 - Identification exacte de la famille produit indiquee par les mentions Basic / Excel / i-magic.
 - Hypothese sur la fonction de la prise jack.
-- Suite de l'etude de la liaison 6 contacts et identification du capteur de vitesse.
+- Methode sure pour identifier la technologie et le signal du capteur de vitesse, puis etude de la liaison 6 contacts.
 
 ## Resultat (rempli par l'executant)
-- Inventaire physique initial documente a partir des informations communiquees.
+- Inventaire physique et observations de fonctionnement documentes a partir des informations communiquees.
+- Cable modulaire de 6 contacts, avec 6 fils visibles, deconnectable aux deux extremites.
+- Capteur de vitesse situe sur le rouleau selon l'observation de l'utilisateur ; affichage coherent en fonctionnement, avec deceleration liee a l'inertie du rouleau.
+- Technologie et signal du capteur non identifies.
 - Aucune mesure electrique, aucun demontage et aucun essai sous tension effectues.
-- La phase 1 reste en cours ; cette tache d'inventaire ne valide pas le fonctionnement du frein ni son protocole.
+- La phase 1 reste en cours ; cette tache d'inventaire ne valide pas le fonctionnement complet du frein ni son protocole.
