@@ -20,11 +20,16 @@ Les 60 W sont la puissance inscrite sur l'etiquette. Cette valeur ne doit pas et
 - Le frein est relie au secteur par un cordon.
 - La console T1652 est separee du frein.
 - La liaison console-frein utilise un connecteur modulaire a 6 contacts (6P6C).
-- Le cable peut etre deconnecte du cote du frein.
+- Le cable est deconnectable aux deux extremites, cote frein et cote console.
+- Six contacts metalliques et six fils sont visibles dans le cable.
 - Aucune prise USB n'est presente sur la console, selon l'inspection communiquee.
 - Le frein comporte une prise jack femelle de 3,5 mm, sans cable branche.
 - La fonction de la prise jack n'est pas confirmee. L'hypothese d'un raccordement de capteur de cadence reste a verifier.
 - Le capteur de cadence d'origine n'a pas ete recupere.
+- Le capteur de vitesse est situe sur le rouleau, selon l'observation de l'utilisateur.
+- La vitesse affichee suit la rotation du rouleau et diminue apres l'arret du pedalage jusqu'a l'arret du rouleau.
+- La vitesse affichee semble coherente pendant le pedalage.
+- La technologie du capteur de vitesse et la nature de son signal ne sont pas identifiees.
 
 ## Mesures electriques
 
@@ -36,6 +41,7 @@ Aucune mesure de tension, courant, resistance ou continuite n'a ete effectuee a 
 | Tension sur les broches du connecteur | Non mesuree |
 | Fonction des broches du connecteur | Inconnue |
 | Fonction de la prise jack 3,5 mm | Non verifiee |
+| Technologie et signal du capteur de vitesse | Inconnus |
 | Resistance des bobines | Non mesuree |
 | Continuite vers capteur ou bobines | Non mesuree |
 
