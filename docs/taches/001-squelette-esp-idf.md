@@ -30,4 +30,16 @@ Creer le squelette du projet ESP-IDF pour ESP32-S3 avec un composant par module 
 Arborescence, CMakeLists d'un composant, `main`, `docs/build.md`.
 
 ## Resultat
-(rempli par l'executant)
+- ESP-IDF v5.5.4 actif et verifie.
+- Documentation et exemples ESP-IDF consultes pour confirmer la structure CMake et la cible esp32s3.
+- Cible esp32s3 configuree avec idf.py set-target esp32s3.
+- Projet ESP-IDF cree a la racine du depot.
+- 12 composants crees avec CMakeLists, source C et header public.
+- main appelle les 12 fonctions init et affiche les messages de demarrage.
+- docs/build.md ajoute avec les commandes de configuration, compilation, flash et moniteur serie.
+- idf.py build : reussi.
+- Firmware genere : upgrade_home_trainer.bin, taille 0x2e6a0 octets.
+- Partition applicative : 1 Mio, 82 % libres.
+- Aucun flash effectue, carte indisponible.
+- Aucun Bluetooth, GPIO, capteur ou controle du frein implemente.
+- Phase 0 reste en cours, en attente des validations materielles.
