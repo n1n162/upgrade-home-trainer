@@ -8,7 +8,7 @@ Statut : conception
 
 ### 1.1 Objectif général
 
-Moderniser un home trainer Tacx i-Magic T1901 en développant un système électronique et logiciel indépendant basé sur un ESP32-S3.
+Moderniser un home trainer Tacx T1901 de la gamme indiquée sur son étiquette comme « Basic / Excel / i-Magic », avec une console Tacx Basic T1652, en développant un système électronique et logiciel indépendant basé sur un ESP32-S3.
 
 Le système devra permettre de transformer ce home trainer ancien en équipement connecté, comparable dans ses fonctions principales à un home trainer moderne.
 
@@ -47,9 +47,11 @@ Le système devra proposer :
 
 | Matériel | État |
 |---|---|
-| Tacx T1901 | Considéré comme acheté |
-| Interface électronique i-Magic | Considérée comme disponible |
-| Câbles d'origine | Considérés comme disponibles |
+| Frein Tacx T1901 | Récupéré et disponible physiquement |
+| Console Tacx Basic T1652 | Récupérée et disponible physiquement |
+| Câble console-frein à connecteurs modulaires 6 contacts | Disponible ; déconnectable côté frein |
+| Capteur de cadence d'origine | Non fourni |
+| Capteur de cadence BLE externe | Solution envisagée, non achetée |
 | Vélo de route | Disponible |
 | ESP32-S3 | À acquérir |
 | Capteur de cadence | À déterminer |
@@ -74,11 +76,11 @@ L'ESP32-S3 sera le contrôleur principal du home trainer.
 
 L'architecture devra permettre deux configurations.
 
-**Configuration A : conservation de l'interface Tacx**
+**Configuration A : étude de la console d'origine**
 
-ESP32-S3 → interface i-Magic → frein T1901.
+ESP32-S3 → interface à définir → console Tacx Basic T1652 → frein T1901.
 
-Cette configuration sera privilégiée si l'interface fonctionne et si son protocole peut être exploité.
+La console T1652 est reliée au frein par un câble modulaire à 6 contacts. Elle ne possède pas de prise USB. Le protocole et les fonctions électriques de cette liaison restent à identifier.
 
 **Configuration B : remplacement de l'interface**
 
@@ -344,7 +346,8 @@ Actions :
 - Identifier le capteur de vitesse.
 - Identifier les signaux de commande.
 - Rechercher la documentation technique.
-- Étudier le protocole de l'interface i-Magic.
+- Étudier la liaison entre la console Tacx Basic T1652 et le frein T1901.
+- Identifier la fonction de la prise jack 3,5 mm du frein, supposée destinée à un capteur de cadence mais non vérifiée.
 
 Deux possibilités :
 - Réutilisation de l'interface.
@@ -534,7 +537,7 @@ Le projet sera considéré comme terminé lorsque les critères suivants seront 
 | Risque | Solution envisagée |
 |---|---|
 | Interface i-Magic HS | Pilotage direct du T1901 |
-| Protocole Tacx inconnu | Analyse USB et documentation |
+| Protocole de la liaison T1652-T1901 inconnu | Relevés électriques et documentation avant toute connexion à l'ESP32 |
 | Capteur de vitesse inaccessible | Capteur Hall externe |
 | Commande du frein complexe | Reproduction progressive de l'électronique |
 | Puissance imprécise | Calibration avec capteur externe |
