@@ -1,5 +1,7 @@
 # Mesures et observations du Tacx T1901
 
+Ce document separe les observations faites sur le materiel de Nicolas des indications issues de sources externes. Aucune des informations de brochage ci-dessous n'a encore ete verifiee electriquement sur son exemplaire.
+
 ## Donnees relevees sur les etiquettes
 
 | Element | Donnee | Source |
@@ -12,39 +14,70 @@
 | Console | Tacx Basic T1652 | Etiquette communiquee |
 | Console | P941116 | Etiquette communiquee |
 | Console | S/N 0209887 | Etiquette communiquee |
+| PCB du capteur | P941206/P940520V07, YL-1, 94V-0, 2002 | Marquages communiques par l'utilisateur |
 
 Les 60 W sont la puissance inscrite sur l'etiquette. Cette valeur ne doit pas etre assimilee sans verification a la puissance mecanique de freinage ni a une consommation permanente.
 
-## Observations physiques
+## Observations physiques communiquees
 
 - Le frein est relie au secteur par un cordon.
 - La console T1652 est separee du frein.
 - La liaison console-frein utilise un connecteur modulaire a 6 contacts (6P6C).
 - Le cable est deconnectable aux deux extremites, cote frein et cote console.
 - Six contacts metalliques et six fils sont visibles dans le cable.
+- La console s'eteint lorsque le cable est debranche du frein : la liaison transporte au minimum son alimentation.
 - Aucune prise USB n'est presente sur la console, selon l'inspection communiquee.
 - Le frein comporte une prise jack femelle de 3,5 mm, sans cable branche.
 - La fonction de la prise jack n'est pas confirmee. L'hypothese d'un raccordement de capteur de cadence reste a verifier.
 - Le capteur de cadence d'origine n'a pas ete recupere.
-- Le capteur de vitesse est situe sur le rouleau, selon l'observation de l'utilisateur.
+- Le capteur de vitesse est situe sur le rouleau.
+- Le capteur de vitesse est decrit comme un composant Omron en forme de fourche, soude directement sur le PCB ; une piece en plastique solidaire du rouleau passe dans cette fourche.
+- « IC4 » est le repere du composant sur le PCB, pas une reference commerciale identifiee.
 - La vitesse affichee suit la rotation du rouleau et diminue apres l'arret du pedalage jusqu'a l'arret du rouleau.
 - La vitesse affichee semble coherente pendant le pedalage.
-- La technologie du capteur de vitesse et la nature de son signal ne sont pas identifiees.
 
-## Mesures electriques
+## Informations de brochage trouvees dans des sources externes
+
+Le README de [totalreverse/ttyT1941](https://github.com/totalreverse/ttyT1941) publie un schema 6P6C qui comporte une colonne T1901. La vue de reference est la prise femelle cote frein, selon le schema de ce depot.
+
+| Broche source | Couleur source | Fonction annoncee pour T1901 | Verification sur notre exemplaire |
+|---:|---|---|---|
+| 1 | Blanc | Capteur de cadence | Non verifiee |
+| 2 | Noir | Masse (GND) | Non verifiee |
+| 3 | Rouge | Commande PWM du champ magnetique | Non verifiee ; commande interdite a ce stade |
+| 4 | Vert | Signal sinusoidal environ +/-20 V | Non verifiee ; niveau potentiellement dangereux |
+| 5 | Jaune | Alimentation superieure a 12 V | Non verifiee ; incompatible GPIO |
+| 6 | Bleu | Signal de vitesse du rouleau | Non verifiee |
+
+La [discussion FortiusANT issue #194](https://github.com/WouterJD/FortiusANT/issues/194) indique pour le frein T1901 :
+- broche 1 : une impulsion par tour de pedalier ;
+- broche 6 : quatre impulsions par tour de rouleau ;
+- broche 4 : signal alternatif utilise pour synchroniser la commande ;
+- broche 3 : commande PWM synchronisee.
+
+Ces informations proviennent de contributeurs du projet. Elles ne constituent ni un schema constructeur ni une mesure realisee sur le T1901 de Nicolas.
+
+**Ne pas supposer que les couleurs et numeros sont deja reperes sur le cable de Nicolas.** L'ordre des broches depend de l'orientation de vue du connecteur. La correspondance physique doit etre documentee avant toute mesure ou interface.
+
+## Etat des mesures electriques
 
 Aucune mesure de tension, courant, resistance ou continuite n'a ete effectuee a ce stade.
 
-| Mesure | Resultat |
+| Mesure / information | Resultat |
 |---|---|
-| Brochage du connecteur 6 contacts | Inconnu |
+| Brochage physique du connecteur de Nicolas | Inconnu |
+| Couleurs et ordre des six fils | Non releves |
 | Tension sur les broches du connecteur | Non mesuree |
-| Fonction des broches du connecteur | Inconnue |
+| Forme et amplitude du signal de vitesse | Non mesurees |
+| Nombre d'impulsions par tour de rouleau | Indication externe : 4 ; non verifie |
+| Fonction electrique des broches | Indications externes disponibles ; non verifiees |
 | Fonction de la prise jack 3,5 mm | Non verifiee |
-| Technologie et signal du capteur de vitesse | Inconnus |
+| Reference commerciale du composant Omron IC4 | Inconnue |
 | Resistance des bobines | Non mesuree |
 | Continuite vers capteur ou bobines | Non mesuree |
 
-## Securite
+## Securite et prochaine etape
 
-Aucune mesure sous tension n'est demandee a cette etape. Toute inspection de continuite doit etre faite frein debranche du secteur. Ne pas injecter de tension et ne pas connecter l'ESP32 ou un capteur aux connecteurs non identifies.
+Aucune mesure sous tension n'est demandee a cette etape. Ne pas sonder le connecteur du T1901 relie au secteur, ne pas injecter de tension et ne pas connecter l'ESP32 ou un adaptateur USB-serie aux broches inconnues.
+
+La prochaine etape documentaire est de comparer l'orientation du connecteur du schema source avec le connecteur reel, puis d'etablir une procedure de mesure sure. Toute mesure necessitant l'ouverture du frein ou l'acces a son circuit secteur devra etre confiee a une personne qualifiee. Les niveaux annonces par les sources externes imposent une interface adaptee ; aucun GPIO ne doit etre expose directement a ces signaux.
