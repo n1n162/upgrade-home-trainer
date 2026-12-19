@@ -19,19 +19,24 @@ Les informations ci-dessous proviennent des observations communiquees pour le ma
 - Numero de serie : 0209887.
 - Aucune prise USB observee.
 - La console est reliee au frein par un cable a connecteur modulaire de 6 contacts (6P6C).
-- Ce cable peut etre deconnecte cote frein.
+- Le cable est deconnectable aux deux extremites, cote frein et cote console.
+- Six contacts metalliques et six fils sont visibles dans le cable.
 - La console est alimentee par sa liaison au frein, selon l'observation communiquee.
 
 ### Capteurs
 - Le capteur de cadence d'origine et son aimant ne sont pas fournis.
 - Un capteur de cadence Bluetooth Low Energy independant est envisage pour l'ESP32-S3. Aucun achat n'est decide.
+- Le capteur de vitesse est situe sur le rouleau, selon l'observation de l'utilisateur.
+- La console affiche une vitesse qui suit la rotation du rouleau. Apres l'arret du pedalage, la vitesse diminue avec l'inertie du rouleau jusqu'a son arret.
+- La vitesse affichee semble coherente pendant le pedalage.
+- La technologie du capteur et la nature de son signal restent inconnues.
 
 ## Connecteurs observes
 
 | Emplacement | Observation | Etat de connaissance |
 |---|---|---|
 | Frein, alimentation | Cordon secteur | Etiquette : 210-240 V AC, 50 Hz, 60 W |
-| Frein, liaison console | Connecteur modulaire 6 contacts, cable amovible cote frein | Brochage et signaux inconnus |
+| Frein, liaison console | Connecteur modulaire 6 contacts, cable amovible aux deux extremites, 6 fils visibles | Brochage et signaux inconnus |
 | Frein, prise auxiliaire | Jack femelle 3,5 mm, rien de branche | Fonction cadence supposee, non confirmee |
 | Console T1652 | Pas de prise USB observee | Observation visuelle communiquee |
 
@@ -48,10 +53,9 @@ Le connecteur 6 contacts est decrit par son nombre de contacts. Son brochage, le
 ## A documenter ensuite
 
 1. References et marquages supplementaires du frein et de la console.
-2. Nombre de contacts effectivement cables dans la fiche 6P6C et disposition des conducteurs, hors tension.
-3. Eventuelles references de capteur de vitesse et emplacement sur le frein.
-4. Cartes electroniques, connecteurs internes et references des composants, uniquement apres definition d'une procedure sure.
-5. Mesures electriques hors tension realisees avec une methode validee.
+2. Identification de la technologie et du signal du capteur de vitesse situe sur le rouleau.
+3. Cartes electroniques, connecteurs internes et references des composants, uniquement apres definition d'une procedure sure.
+4. Mesures electriques hors tension realisees avec une methode validee.
 
 ## Fichiers
 
