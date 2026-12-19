@@ -17,9 +17,13 @@ Une entree par session : date, ce qui a ete fait, mesures, decisions.
 - Frein identifie comme Tacx T1901 ; etiquette : mentions « Basic », « Excel », « i-magic », 210-240 V AC, 50 Hz, 60 W.
 - Console identifiee comme Tacx Basic T1652, reference P941116, numero de serie 0209887.
 - Console separee du frein, reliee par un cable modulaire a 6 contacts, avec 6 contacts metalliques et 6 fils visibles ; cable deconnectable aux deux extremites. Aucune prise USB observee sur la console.
+- La console s'eteint lorsque le cable est debranche du frein : la liaison transporte au minimum son alimentation.
 - Prise jack femelle 3,5 mm presente sur le frein et inutilisee. Une fonction de raccordement de capteur de cadence est supposee d'apres les recherches de l'utilisateur, sans verification.
 - Capteur de cadence d'origine non fourni ; capteur BLE independant envisage pour l'ESP32-S3, sans achat decide.
-- Capteur de vitesse observe sur le rouleau. La vitesse affichee suit la rotation du rouleau, diminue apres l'arret du pedalage avec son inertie et semble coherente pendant le pedalage.
-- Technologie et signal du capteur de vitesse non identifies.
-- Aucune mesure electrique, aucun test sous tension et aucun demontage effectues.
-- Phase 1 passee a « en cours ». Le brochage, les signaux et le mode de commande du frein ne sont pas valides.
+- Capteur de vitesse observe sur le rouleau. Il est decrit comme un composant Omron en forme de fourche, soude directement sur le PCB ; une piece en plastique solidaire du rouleau passe dans la fourche.
+- References PCB communiquees : P941206/P940520V07, YL-1, 94V-0, 2002. Le composant est repere IC4 sur le PCB ; sa reference commerciale exacte reste inconnue.
+- La vitesse affichee suit la rotation du rouleau, diminue apres l'arret du pedalage avec son inertie et semble coherente pendant le pedalage.
+- Recherche documentaire : le depot totalreverse/ttyT1941 publie un brochage 6P6C avec une colonne T1901. La discussion WouterJD/FortiusANT issue #194 indique quatre impulsions par tour de rouleau sur la broche 6 et decrit les fonctions annoncees des autres broches.
+- Les informations de brochage et de signaux externes sont documentees comme pistes, non verifiees sur notre exemplaire. Les sources mentionnent notamment une alimentation superieure a 12 V et un signal alternatif d'environ +/-20 V ; aucun GPIO ne doit etre raccorde directement.
+- Aucune mesure electrique, aucun essai sous tension et aucun raccordement a l'ESP32 effectues.
+- Phase 1 reste en cours : orientation, correspondance des broches, niveaux reels et methode sure d'interface a determiner.
