@@ -80,7 +80,7 @@ L'architecture devra permettre deux configurations.
 
 ESP32-S3 → interface à définir → console Tacx Basic T1652 → frein T1901.
 
-La console T1652 est reliée au frein par un câble modulaire à 6 contacts. Elle ne possède pas de prise USB. Le protocole et les fonctions électriques de cette liaison restent à identifier.
+La console T1652 est reliée au frein par un câble modulaire à 6 contacts et s'éteint lorsque ce câble est débranché du frein : la liaison transporte au minimum son alimentation. Des sources communautaires publient un brochage pour le T1901 et annoncent notamment un signal de vitesse sur la broche 6. Ce brochage et ces signaux restent à vérifier sur notre exemplaire. La console ne possède pas de prise USB.
 
 **Configuration B : remplacement de l'interface**
 
@@ -345,8 +345,10 @@ Actions :
 - Identifier les bobines.
 - Identifier le capteur de vitesse.
 - Identifier les signaux de commande.
-- Rechercher la documentation technique.
-- Étudier la liaison entre la console Tacx Basic T1652 et le frein T1901.
+- Rechercher la documentation technique et les projets communautaires existants.
+- Étudier la liaison 6 contacts entre la console Tacx Basic T1652 et le frein T1901.
+- Comparer le brochage publié par totalreverse/ttyT1941 et les informations de WouterJD/FortiusANT avec la révision réelle du T1901.
+- Déterminer l'orientation de référence du connecteur et la correspondance des conducteurs.
 - Identifier la fonction de la prise jack 3,5 mm du frein, supposée destinée à un capteur de cadence mais non vérifiée.
 
 Deux possibilités :
@@ -357,9 +359,10 @@ Validation :
 - Schéma électrique documenté.
 - Fonctionnement du frein compris.
 - Capteur de vitesse identifié.
-- Méthode de commande déterminée.
+- Brochage et niveaux électriques de la liaison établis pour notre exemplaire.
+- Méthode de lecture de vitesse et méthode de commande déterminées avec protections adaptées.
 
-Aucune modification de puissance avant cette validation.
+Les informations issues de projets tiers ne valent pas validation sur notre exemplaire. Aucune mesure sous tension, connexion de l'ESP32 ou modification de puissance avant définition et validation d'une procédure électrique sûre.
 
 ## PHASE 2 – Lecture de vitesse
 
@@ -537,7 +540,8 @@ Le projet sera considéré comme terminé lorsque les critères suivants seront 
 | Risque | Solution envisagée |
 |---|---|
 | Interface i-Magic HS | Pilotage direct du T1901 |
-| Protocole de la liaison T1652-T1901 inconnu | Relevés électriques et documentation avant toute connexion à l'ESP32 |
+| Brochage publié de la liaison T1901 non vérifié sur notre exemplaire | Comparaison des sources, orientation du connecteur et validation électrique sûre avant toute connexion à l'ESP32 |
+| Présence de tensions supérieures aux niveaux GPIO sur le câble | Interface d'adaptation et protections à concevoir après identification des signaux ; aucun raccordement direct |
 | Capteur de vitesse inaccessible | Capteur Hall externe |
 | Commande du frein complexe | Reproduction progressive de l'électronique |
 | Puissance imprécise | Calibration avec capteur externe |
