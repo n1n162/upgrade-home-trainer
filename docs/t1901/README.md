@@ -64,7 +64,7 @@ Sur le cable de Nicolas, les fiches sont males aux deux extremites et les prises
 2. Couleurs et ordre visuel des six conducteurs du cable de Nicolas, observes aux deux extremites.
 3. Confirmation que le brochage publie correspond a la revision exacte de notre T1901 et de sa carte.
 4. Nature electrique, amplitude et forme du signal de vitesse sur la broche annoncee comme broche 6.
-5. Confirmation des quatre impulsions par tour de rouleau.
+5. Determination du nombre reel d'impulsions par tour de rouleau, sans reprendre comme acquise la valeur annoncee dans des sources non confirmees.
 6. Methode d'isolation et d'adaptation du signal avant toute connexion a l'ESP32-S3.
 7. Identification exacte du composant Omron repere IC4 et du traitement effectue par le PCB.
 
