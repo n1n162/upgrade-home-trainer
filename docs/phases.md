@@ -28,9 +28,10 @@ Statuts : a faire / en cours / valide (valide = valide par Nicolas).
 
 ## Recherche documentaire T1901
 - Le depot totalreverse/ttyT1941 publie un brochage 6P6C comportant une colonne T1901.
-- La discussion WouterJD/FortiusANT issue #194 indique notamment quatre impulsions par tour de rouleau sur la broche 6, selon le brochage de cette source.
+- FortiusANT issue #194 concerne un ensemble T1901 avec console T1682 ; elle ne confirme pas le nombre d'impulsions par tour ni les fonctions electriques des broches pour notre ensemble T1901/T1652.
 - Les sources annoncent aussi des niveaux superieurs a 12 V et un signal alternatif d'environ +/-20 V sur certaines broches.
 - Ces informations ne sont pas verifiees sur notre exemplaire. Aucun raccordement, mesure sous tension ou essai de commande n'a ete effectue.
+- Le cable possede deux fiches males et les appareils deux prises femelles. L'ordre visuel des fils, contacts en haut et languette en bas, est blanc, noir, rouge, vert, jaune, bleu aux deux extremites. La continuite electrique et la correspondance avec la numerotation du schema source ne sont pas verifiees.
 - La liaison transporte au minimum l'alimentation de la console ; le signal de vitesse sur cette liaison reste a confirmer physiquement et electriquement.
 
 La phase 1 reste en cours. L'inventaire physique et la recherche documentaire sont avances, mais le brochage de notre cable, les niveaux reels, la nature du signal de vitesse et la methode de commande sure ne sont pas valides par Nicolas.
