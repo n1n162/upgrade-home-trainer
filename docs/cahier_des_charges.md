@@ -347,8 +347,8 @@ Actions :
 - Identifier les signaux de commande.
 - Rechercher la documentation technique et les projets communautaires existants.
 - Étudier la liaison 6 contacts entre la console Tacx Basic T1652 et le frein T1901.
-- Comparer le brochage publié par totalreverse/ttyT1941 et les informations de WouterJD/FortiusANT avec la révision réelle du T1901.
-- Déterminer l'orientation de référence du connecteur et la correspondance des conducteurs.
+- Examiner le brochage publié par totalreverse/ttyT1941 comme piste documentaire, puis vérifier sa correspondance avec la révision réelle du T1901. FortiusANT issue #194 concerne un ensemble T1901 avec console T1682 et ne valide pas les impulsions ni les fonctions électriques des broches de notre ensemble T1901/T1652.
+- Documenter l'ordre visuel des conducteurs et établir leur correspondance avec la numérotation du schéma source, sans déduire la continuité électrique des seules couleurs.
 - Identifier la fonction de la prise jack 3,5 mm du frein, supposée destinée à un capteur de cadence mais non vérifiée.
 
 Deux possibilités :
