@@ -23,7 +23,8 @@ Une entree par session : date, ce qui a ete fait, mesures, decisions.
 - Capteur de vitesse observe sur le rouleau. Il est decrit comme un composant Omron en forme de fourche, soude directement sur le PCB ; une piece en plastique solidaire du rouleau passe dans la fourche.
 - References PCB communiquees : P941206/P940520V07, YL-1, 94V-0, 2002. Le composant est repere IC4 sur le PCB ; sa reference commerciale exacte reste inconnue.
 - La vitesse affichee suit la rotation du rouleau, diminue apres l'arret du pedalage avec son inertie et semble coherente pendant le pedalage.
-- Recherche documentaire : le depot totalreverse/ttyT1941 publie un brochage 6P6C avec une colonne T1901. La discussion WouterJD/FortiusANT issue #194 indique quatre impulsions par tour de rouleau sur la broche 6 et decrit les fonctions annoncees des autres broches.
+- Recherche documentaire : le depot totalreverse/ttyT1941 publie un brochage 6P6C avec une colonne T1901. FortiusANT issue #194 porte sur un ensemble T1901/T1682, mais ne confirme pas le nombre d'impulsions par tour ni les fonctions electriques des broches pour notre ensemble T1901/T1652.
 - Les informations de brochage et de signaux externes sont documentees comme pistes, non verifiees sur notre exemplaire. Les sources mentionnent notamment une alimentation superieure a 12 V et un signal alternatif d'environ +/-20 V ; aucun GPIO ne doit etre raccorde directement.
+- Cable : fiches males aux deux extremites et prises femelles sur le frein et la console. Contacts metalliques en haut, languette en bas, l'ordre visuel des fils est blanc, noir, rouge, vert, jaune, bleu aux deux extremites. La continuite electrique n'a pas ete testee.
 - Aucune mesure electrique, aucun essai sous tension et aucun raccordement a l'ESP32 effectues.
 - Phase 1 reste en cours : orientation, correspondance des broches, niveaux reels et methode sure d'interface a determiner.
