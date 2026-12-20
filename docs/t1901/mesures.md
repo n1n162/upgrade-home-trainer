@@ -49,15 +49,9 @@ Le README de [totalreverse/ttyT1941](https://github.com/totalreverse/ttyT1941) p
 | 5 | Jaune | Alimentation superieure a 12 V | Non verifiee ; incompatible GPIO |
 | 6 | Bleu | Signal de vitesse du rouleau | Non verifiee |
 
-La [discussion FortiusANT issue #194](https://github.com/WouterJD/FortiusANT/issues/194) indique pour le frein T1901 :
-- broche 1 : une impulsion par tour de pedalier ;
-- broche 6 : quatre impulsions par tour de rouleau ;
-- broche 4 : signal alternatif utilise pour synchroniser la commande ;
-- broche 3 : commande PWM synchronisee.
+La [discussion FortiusANT issue #194](https://github.com/WouterJD/FortiusANT/issues/194) porte sur un ensemble T1901 avec une console T1682. Elle ne confirme pas le nombre d'impulsions par tour ni les fonctions electriques des broches pour notre ensemble T1901/T1652. Elle est conservee comme contexte de recherche, pas comme source de validation du brochage ou des signaux.
 
-Ces informations proviennent de contributeurs du projet. Elles ne constituent ni un schema constructeur ni une mesure realisee sur le T1901 de Nicolas.
-
-**Ne pas supposer que les couleurs et numeros sont deja reperes sur le cable de Nicolas.** L'ordre des broches depend de l'orientation de vue du connecteur. La correspondance physique doit etre documentee avant toute mesure ou interface.
+Sur le cable de Nicolas, les deux extremites sont des fiches males ; les prises du frein et de la console sont femelles. En tenant chaque fiche avec les contacts metalliques en haut et la languette en bas, l'ordre visuel releve de gauche a droite est : blanc, noir, rouge, vert, jaune, bleu. Le meme ordre visuel a ete observe aux deux extremites. Cela ne prouve pas la continuite electrique des conducteurs et ne suffit pas a etablir leur numerotation selon le schema source.
 
 ## Etat des mesures electriques
 
@@ -66,10 +60,10 @@ Aucune mesure de tension, courant, resistance ou continuite n'a ete effectuee a 
 | Mesure / information | Resultat |
 |---|---|
 | Brochage physique du connecteur de Nicolas | Inconnu |
-| Couleurs et ordre des six fils | Non releves |
+| Couleurs et ordre visuel des six fils | Blanc, noir, rouge, vert, jaune, bleu aux deux extremites ; continuite non testee |
 | Tension sur les broches du connecteur | Non mesuree |
 | Forme et amplitude du signal de vitesse | Non mesurees |
-| Nombre d'impulsions par tour de rouleau | Indication externe : 4 ; non verifie |
+| Nombre d'impulsions par tour de rouleau | Non confirme par les sources actuellement retenues |
 | Fonction electrique des broches | Indications externes disponibles ; non verifiees |
 | Fonction de la prise jack 3,5 mm | Non verifiee |
 | Reference commerciale du composant Omron IC4 | Inconnue |
