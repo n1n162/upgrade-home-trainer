@@ -36,14 +36,15 @@ Consigner les references, inscriptions, liaisons, connecteurs et observations de
 - Identification exacte de la famille produit indiquee par les mentions Basic / Excel / i-magic.
 - Hypothese sur la fonction de la prise jack.
 - Correspondance entre le brochage communautaire publie et la revision de notre T1901.
-- Orientation de reference du connecteur, couleurs et ordre des conducteurs.
+- Correspondance entre l'ordre visuel des couleurs observe sur le cable et la numerotation du schema source.
 - Methode sure pour verifier le signal de vitesse et concevoir une interface protegee.
 
 ## Resultat (rempli par l'executant)
 - Inventaire physique et observations de fonctionnement documentes a partir des informations communiquees.
 - Le cable modulaire a 6 contacts est deconnectable aux deux extremites ; la console s'eteint lorsqu'il est debranche du frein, ce qui confirme que la liaison transporte son alimentation.
 - Le capteur de vitesse est situe sur le rouleau ; il est decrit comme un composant Omron en forme de fourche, soude sur le PCB. References PCB communiquees : P941206/P940520V07, YL-1, 94V-0, 2002.
-- Le depot totalreverse/ttyT1941 publie un brochage 6P6C avec une colonne T1901. La discussion WouterJD/FortiusANT issue #194 indique quatre impulsions par tour de rouleau sur la broche 6, ainsi que des fonctions annoncees pour les broches 1, 3 et 4.
+- Le depot totalreverse/ttyT1941 publie un brochage 6P6C avec une colonne T1901. FortiusANT issue #194 concerne un ensemble T1901/T1682, mais ne confirme pas les impulsions ni les fonctions electriques des broches pour notre ensemble T1901/T1652.
 - Ces informations externes sont consignees comme pistes documentaires, non verifiees sur notre exemplaire.
+- Les fiches du cable sont males aux deux extremites ; les prises du frein et de la console sont femelles. Contacts metalliques en haut et languette en bas, l'ordre visuel releve de gauche a droite est blanc, noir, rouge, vert, jaune, bleu aux deux extremites. Aucune mesure de continuite n'a ete effectuee ; cet ordre visuel ne prouve pas la correspondance electrique des conducteurs.
 - Aucune mesure electrique, aucun demontage supplementaire et aucun essai sous tension effectues.
 - La tache reste ouverte jusqu'a validation par Nicolas du brochage de reference, de la correspondance physique et de la methode sure de verification. La phase 1 reste en cours.
