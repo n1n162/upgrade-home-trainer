@@ -47,21 +47,21 @@ Le depot [totalreverse/ttyT1941](https://github.com/totalreverse/ttyT1941) publi
 | 5 | Jaune | Alimentation superieure a 12 V | Niveau incompatible avec une entree ESP32 |
 | 6 | Bleu | Signal de vitesse du rouleau | Source externe, non verifie sur notre exemplaire |
 
-Une discussion de [FortiusANT, issue #194](https://github.com/WouterJD/FortiusANT/issues/194) precise, pour le T1901, que la broche 1 fournit une impulsion par tour de pedalier et que la broche 6 fournit quatre impulsions par tour de rouleau. Elle indique aussi que la broche 4 sert de reference de synchronisation et que la broche 3 porte une commande PWM synchronisee. Ces indications sont des informations communautaires, pas des mesures effectuees sur notre frein.
+La discussion de [FortiusANT, issue #194](https://github.com/WouterJD/FortiusANT/issues/194) concerne un ensemble T1901 avec une console T1682. Elle ne permet pas de confirmer le nombre d'impulsions par tour ni les fonctions electriques des broches sur notre exemplaire. Notre console est une T1652. Cette issue est conservee comme contexte de recherche uniquement.
 
-**Ne pas transposer les couleurs ni le numero des broches au cable de Nicolas sans verifier l'orientation exacte du connecteur et la correspondance physique.** La presence de six fils est observee, mais leurs couleurs et leur ordre n'ont pas ete releves.
+Sur le cable de Nicolas, les fiches sont males aux deux extremites et les prises du frein et de la console sont femelles. L'utilisateur a releve, en regardant chaque fiche avec les contacts metalliques en haut et la languette en bas, l'ordre suivant de gauche a droite : blanc, noir, rouge, vert, jaune, bleu. Le meme ordre visuel est present aux deux extremites. Cette observation ne prouve pas a elle seule la continuite electrique de chaque conducteur ni la correspondance avec la numerotation du schema source.
 
 ## Projets et ressources externes
 
 - [totalreverse/ttyT1941](https://github.com/totalreverse/ttyT1941) : schema du cable 6P6C avec fonctions annoncees pour T1901 et T1941. Le logiciel vise principalement le frein moteur T1941 ; le tableau distingue explicitement le T1901.
 - [WouterJD/FortiusANT](https://github.com/WouterJD/FortiusANT) : projet d'interface entre anciens equipements Tacx et des logiciels d'entrainement. Son code distingue plusieurs consoles et freins, dont le frein magnetique T1901.
-- [FortiusANT, issue #194](https://github.com/WouterJD/FortiusANT/issues/194) : discussion sur un T1901 avec une console T1682. La console T1682 n'est pas notre T1652 ; seules les informations explicitement attribuees au frein T1901 sont retenues comme pistes.
+- [FortiusANT, issue #194](https://github.com/WouterJD/FortiusANT/issues/194) : discussion sur un T1901 avec une console T1682. Cette discussion ne confirme pas les nombres d'impulsions ni le brochage electrique de notre ensemble T1901/T1652 ; elle ne doit pas etre citee comme preuve de ces caracteristiques.
 - [Tacx Flow ANT conversion sur Hackaday](https://hackaday.io/project/164276-tacx-flow-ant-conversion) : projet de conversion d'un Tacx Flow, mentionne dans la discussion FortiusANT.
 
 ## Ce qui reste a verifier sur notre exemplaire
 
 1. Orientation de reference du connecteur et correspondance physique des six broches.
-2. Couleurs et ordre des six conducteurs du cable de Nicolas.
+2. Couleurs et ordre visuel des six conducteurs du cable de Nicolas, observes aux deux extremites.
 3. Confirmation que le brochage publie correspond a la revision exacte de notre T1901 et de sa carte.
 4. Nature electrique, amplitude et forme du signal de vitesse sur la broche annoncee comme broche 6.
 5. Confirmation des quatre impulsions par tour de rouleau.
